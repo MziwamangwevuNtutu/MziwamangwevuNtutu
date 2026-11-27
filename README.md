@@ -32,9 +32,9 @@
 | Discipline | Technologies & Tools |
 |---|---|
 | **Frontend Architecture** | <img src="./Images/Frontend%20Architecture.jpg" alt="Frontend technologies" height="70"> |
-| **Backend Infrastructure** | <img src="./Images/Backend%20Architecture.jpg" alt="Backend technologies" height="70"> |
-| **DevOps & Cloud** | <img src="./Images/Devops%20%26%20Cloud.jpeg" alt="DevOps and cloud technologies" height="70"> |
-| **Quality Assurance** | <img src="./Images/Quality%20Assurance.jpeg" alt="Quality assurance tools" height="70"> |
+| **Backend Infrastructure** | <img src="./Images/Backend%20Architecture.jpg" alt="Backend technologies" height="200"> |
+| **DevOps & Cloud** | <img src="./Images/Devops%20%26%20Cloud.jpeg" alt="DevOps and cloud technologies" height="200"> |
+| **Quality Assurance** | <img src="./Images/Quality%20Assurance.jpeg" alt="Quality assurance tools" height="140"> |
 
 ---
 
