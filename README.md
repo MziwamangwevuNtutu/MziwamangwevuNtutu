@@ -11,7 +11,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=MziwamangwevuNtutu&label=Profile%20views&color=0e75b6&style=flat-square)
 ![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-brightgreen?style=flat-square)
 ![Education](https://img.shields.io/badge/DIPLOMA-CPUT_ICT_(2026)-blue?style=flat-square)
-![Studying](https://img.shields.io/badge/STUDYING-Advanced_Diploma-orange?style=flat-square)
+
 
 </div>
 
