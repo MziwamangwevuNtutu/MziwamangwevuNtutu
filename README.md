@@ -66,7 +66,6 @@
 - 🎓 **National Diploma in ICT: Applications Development**, Cape Peninsula University of Technology (April 2026)
 - 📜 **Introduction to Jira**: [View certificate](./Certifications/Introduction%20to%20JIRA%20Certificate.pdf)
 
---
 
 ## 📫 Let's Connect
 
