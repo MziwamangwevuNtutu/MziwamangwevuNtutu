@@ -66,18 +66,7 @@
 - 🎓 **National Diploma in ICT: Applications Development**, Cape Peninsula University of Technology (April 2026)
 - 📜 **Introduction to Jira**: [View certificate](./Certifications/Introduction%20to%20JIRA%20Certificate.pdf)
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=MziwamangwevuNtutu&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MziwamangwevuNtutu&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
----
+--
 
 ## 📫 Let's Connect
 
