@@ -10,8 +10,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=MziwamangwevuNtutu&label=Profile%20views&color=0e75b6&style=flat-square)
 ![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-brightgreen?style=flat-square)
-![Education](https://img.shields.io/badge/DIPLOMA-CPUT_ICT_(2026)-blue?style=flat-square)
-
+![Education](https://img.shields.io/badge/GRADUATE-CPUT_ICT_(2026)-blue?style=flat-square)
 
 </div>
 
@@ -19,12 +18,12 @@
 
 ## 🎯 Executive Profile
 
-> **Software Developer** with a Diploma in ICT (Applications Development) from the **Cape Peninsula University of Technology**, currently pursuing an **Advanced Diploma**. I build full-stack web applications with **React, Java Spring Boot and MySQL**, and I have hands-on industry experience from a **Software Developer Internship at Plum Systems**, where I worked on a property rental application, tested software and resolved client-reported issues.
+> **Software Developer** with a Diploma in ICT (Applications Development) from the **Cape Peninsula University of Technology**. I build full-stack web applications with **React, Java Spring Boot and MySQL**, and I have hands-on industry experience from a **Software Developer Internship at Plum Systems**, where I worked on a property rental application, tested software and resolved client-reported issues.
 
 - 📍 **Location:** Cape Town, Western Cape, South Africa (open to remote)
 - 🎯 **Target roles:** Graduate Software Developer · Junior Full-Stack Developer · Application Support / QA
 - 🔬 **Interests:** Software development, academic research (AI in education), career growth in the South African tech landscape
-- 🔭 **Current Mission:** Advanced Diploma studies · Building production-minded full-stack applications
+- 🔭 **Current Mission:** Seeking a graduate software development role · Building production-minded full-stack applications
 
 ---
 
@@ -32,11 +31,10 @@
 
 | Discipline | Technologies & Tools |
 |---|---|
-| **Frontend Architecture** | <img src="./Images/Frontend%20Architecture.jpg" alt="Frontend technologies" height="60"> |
-| **Backend Infrastructure** | <img src="./Images/Backend%20Architecture.jpg" alt="Backend technologies" height="60"> |
-| **DevOps & Cloud** | <img src="./Images/Devops%20%26%20Cloud.jpeg" alt="DevOps and cloud technologies" height="60"> |
-| **Quality Assurance** | <img src="./Images/Quality%20Assurance.jpeg" alt="Quality assurance tools" height="60"> |
-| **Core Stack** | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/-Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
+| **Frontend Architecture** | <img src="./Images/Frontend%20Architecture.jpg" alt="Frontend technologies" height="70"> |
+| **Backend Infrastructure** | <img src="./Images/Backend%20Architecture.jpg" alt="Backend technologies" height="70"> |
+| **DevOps & Cloud** | <img src="./Images/Devops%20%26%20Cloud.jpeg" alt="DevOps and cloud technologies" height="70"> |
+| **Quality Assurance** | <img src="./Images/Quality%20Assurance.jpeg" alt="Quality assurance tools" height="70"> |
 
 ---
 
@@ -65,7 +63,6 @@
 
 ## 🎓 Education & Certifications
 
-- 🎓 **Advanced Diploma**, in progress, Cape Peninsula University of Technology
 - 🎓 **National Diploma in ICT: Applications Development**, Cape Peninsula University of Technology (April 2026)
 - 📜 **Introduction to Jira**: [View certificate](./Certifications/Introduction%20to%20JIRA%20Certificate.pdf)
 
